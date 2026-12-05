@@ -427,7 +427,7 @@
     },
     {
       "key": "wijerathne2018_scalable",
-      "title": "Scalable HPC enhanced agent based system for simulating mixed-mode evacuation of large urban areas",
+      "title": "Scalable HPC enhanced agent based system for simulating mixed mode evacuation of large urban areas",
       "authors": "Lalith Wijerathne, Wasuwat Petprakob, Leonel Aguilar, Muneo Hori, Tsuyoshi Ichimura",
       "venue": "Transportation Research Procedia",
       "year": 2018,
@@ -458,7 +458,7 @@
     },
     {
       "key": "aguilar2017_hpc_simulator",
-      "title": "On the performance and scalability of an HPC-enhanced Multi-Agent System based evacuation simulator",
+      "title": "On the performance and scalability of an HPC enhanced Multi Agent System based evacuation simulator",
       "authors": "Leonel Aguilar, Maddegedara Lalith, Tsuyoshi Ichimura, Muneo Hori",
       "venue": "Procedia Computer Science",
       "year": 2017,
